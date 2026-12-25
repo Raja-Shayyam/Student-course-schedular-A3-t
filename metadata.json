@@ -1,0 +1,6 @@
+{
+  "name": "StudyCorner",
+  "description": "A productivity-first student corner-desk portal for managing courses, tracking study records and GPA hours, and discovering live reading references via Open Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
